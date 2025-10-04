@@ -1,0 +1,17 @@
+{
+  "name": "jhm5homework",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-10-04",
+  
+  "assets": {
+    "directory": "public",
+    "include": ["**/*"]
+  },
+
+  "build": {
+    "command": "npm run build"
+  },
+
+  "workers_dev": true,
+  "account_id": "add04179ba145a6da3507cdfd06a59c7"
+}
